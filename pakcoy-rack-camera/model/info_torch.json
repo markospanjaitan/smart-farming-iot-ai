@@ -1,0 +1,15 @@
+{
+  "arsitektur": "torchvision.mobilenet_v2 + Dropout(0.3) + Linear(1280,4), kelas ModelPakcoy",
+  "masukan": "float32 NCHW (N,3,224,224), RGB, nilai 0-255; normalisasi ImageNet di dalam model",
+  "ubah_ukuran": "PIL Image.BILINEAR ke 224x224",
+  "keluaran": "logit 4 kelas, softmax untuk peluang",
+  "kelas": [
+    "KELAS 1 (0-8 HST)",
+    "KELAS 2 (9-16 HST)",
+    "KELAS 3 (17-24 HST)",
+    "KELAS 4 (25+ HST)"
+  ],
+  "versi": "2026-12-05_1426",
+  "torch": "2.15.0+cpu",
+  "torchvision": "0.29.2+cpu"
+}
